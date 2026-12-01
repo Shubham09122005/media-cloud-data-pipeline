@@ -1,0 +1,16 @@
+user_id,platform,watch_time_minutes,event_date
+U001,Netflix,120,2026-11-20
+U002,YouTube,65,2026-11-20
+U003,Prime Video,95,2026-11-21
+U001,Netflix,45,2026-11-21
+U004,YouTube,80,2026-11-22
+U005,Disney Plus,55,2026-11-22
+U006,Netflix,110,2026-11-23
+U002,YouTube,35,2026-11-23
+U007,Prime Video,70,2026-11-24
+U008,Disney Plus,90,2026-11-24
+U003,Netflix,60,2026-11-25
+U009,YouTube,105,2026-11-25
+U010,Prime Video,40,2026-11-26
+U005,Disney Plus,75,2026-11-26
+U011,Netflix,130,2026-11-27
